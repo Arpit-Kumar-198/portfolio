@@ -86,7 +86,7 @@ npm run dev
 
 ## 📬 Connect With Me
 
-* **Email:** [arpit19842@gmail.com](mailto:arpit19842@gmail.com)
+* **Email:** [arpitkumar19842@gmail.com](mailto:arpitkumar19842@gmail.com)
 * **LinkedIn:** https://www.linkedin.com/in/arpit-fullstack-dev/
 * **GitHub:** https://github.com/Arpit-Kumar-198
 
