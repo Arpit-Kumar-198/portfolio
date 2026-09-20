@@ -88,7 +88,6 @@ npm run dev
 
 * **Email:** [arpitkumar19842@gmail.com](mailto:arpitkumar19842@gmail.com)
 * **LinkedIn:** https://www.linkedin.com/in/arpit-fullstack-dev/
-* **GitHub:** https://github.com/Arpit-Kumar-198
 
 ---
 
