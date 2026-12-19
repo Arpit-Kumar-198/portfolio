@@ -9,7 +9,7 @@ const Navbar = () => {
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
           {/* Logo */}
           <a href="#home" className="text-3xl font-bold text-[#F5B82E]">
-            ARPIT.dev
+            {"<Arpit />"}
           </a>
 
           {/* Desktop Navigation */}
